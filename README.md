@@ -2,6 +2,10 @@
 
 Fresh lime, light and airy. A light theme for [Omarchy](https://omarchy.org).
 
+![Passport preview](preview.png)
+
+The preview is a drawing of the theme in use, not a screenshot.
+
 ## Install
 
 ```bash
@@ -9,6 +13,14 @@ omarchy theme install https://github.com/neshath/omarchy-passport-theme
 ```
 
 You can also paste that address into the theme installer in the Omarchy menu. Omarchy switches to the theme as soon as it's installed. To come back to it later, press `Super + Ctrl + T` and pick Passport.
+
+## Wallpapers
+
+Press `Super + Ctrl + W` to choose between them.
+
+![Passport wallpaper 1](backgrounds/1-passport.jpg)
+
+![Passport wallpaper 2](backgrounds/2-passport.jpg)
 
 ## Colors
 
